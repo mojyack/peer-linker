@@ -1,5 +1,5 @@
-cutil https://github.com/mojyack/cutil.git 9bab1bbd6cd836bc5d3062ed7b48131ea63e35fe
+cutil https://github.com/mojyack/cutil.git ab03e4080027c9e0e07bd80137b57a6485513504
 cutil-macros https://github.com/mojyack/cutil-macros.git e3d95d06be45548f4bd5a195a6c9a54a7b24f072
-crypto-utils https://github.com/mojyack/crypto-utils 4740c230e17cf9fc7b0f6b8034b3596772106d19
-netprotocol https://github.com/mojyack/netprotocol c31aad1e203562430a18a20470a9c6d952eb9692
+crypto-utils https://github.com/mojyack/crypto-utils 2e626454bcea66219e8a36527330dba67aae9c18
+netprotocol https://github.com/mojyack/netprotocol 84d734a2b51b4bd3d31843dfea0f2bdf098454bd
 process-spawn-cpp https://github.com/mojyack/process-spawn-cpp 5bb95b1612858775909a7e302ac2b7b9bf971228
